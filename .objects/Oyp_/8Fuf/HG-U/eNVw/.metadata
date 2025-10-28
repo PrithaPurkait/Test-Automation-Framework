@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Sign In",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "eNVwhaN1SUupZriET5tmiQ",
+  "Reference": "WFdXBaiFP0S_ZcK9DKGNsA/eNVwhaN1SUupZriET5tmiQ",
+  "ParentRef": "WFdXBaiFP0S_ZcK9DKGNsA/HG-UCBEpe0yRZ2RKi2i8wg",
+  "Created": "2025-10-28T05:10:51.1484946Z",
+  "Updated": "2025-10-28T05:10:51.1484946Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="udGWKEEqMUuXAHV7Ff7oXA" Reference="WFdXBaiFP0S_ZcK9DKGNsA/eNVwhaN1SUupZriET5tmiQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" Accuracy="0.51" BrowserURL="https://uibank.uipath.com/login" DesignTimeRectangle="619, 519, 128, 39" DesignTimeScaleFactor="0.800000011920929" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='Sign In' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' aaname='Sign In' type='submit' class='btn btn-white form-button' check:text='Sign In' /&gt;" Guid="246e702e-ce12-4fad-8a6e-8c946025d903" ScopeSelectorArgument="&lt;html app='chrome.exe' title='UiBank-Login' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="59979e33b76852262efd2cbc0fbe7c7d.png" xmlns="">0HJJWFUxvY0uKqB5qWkHdzw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

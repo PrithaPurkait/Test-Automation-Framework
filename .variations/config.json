@@ -1,0 +1,12 @@
+{
+  "dataVariationFileInfo": [
+    {
+      "filePath": ".variations\\LoginData_Sheet1.json",
+      "dataVariationType": "File"
+    },
+    {
+      "filePath": ".variations\\XBrowserTemplateDataVariation.json",
+      "dataVariationType": "File"
+    }
+  ]
+}
